@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1470-shuffle-the-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1528-shuffle-string](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1528-shuffle-string) |
+| [1642-furthest-building-you-can-reach](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1816-truncate-sentence](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1816-truncate-sentence) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0767-reorganize-string) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0881-boats-to-save-people](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0881-boats-to-save-people) |
+| [1642-furthest-building-you-can-reach](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [2233-maximum-product-after-k-increments](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/2233-maximum-product-after-k-increments) |
 ## Linked List
 |  |
@@ -461,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1642-furthest-building-you-can-reach](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1642-furthest-building-you-can-reach) |
 | [2233-maximum-product-after-k-increments](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/2233-maximum-product-after-k-increments) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Data Stream
