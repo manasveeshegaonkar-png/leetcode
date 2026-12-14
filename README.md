@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0704-binary-search) |
+| [0740-delete-and-earn](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0740-delete-and-earn) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0871-minimum-number-of-refueling-stops) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0692-top-k-frequent-words) |
+| [0740-delete-and-earn](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0740-delete-and-earn) |
 | [0767-reorganize-string](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0904-fruit-into-baskets) |
@@ -392,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0213-house-robber-ii) |
 | [0392-is-subsequence](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0509-fibonacci-number) |
+| [0740-delete-and-earn](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0871-minimum-number-of-refueling-stops) |
 | [1137-n-th-tribonacci-number](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/1137-n-th-tribonacci-number) |
