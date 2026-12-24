@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0502-ipo](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0658-find-k-closest-elements) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0621-task-scheduler](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0621-task-scheduler) |
 | [0692-top-k-frequent-words](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0692-top-k-frequent-words) |
 | [0740-delete-and-earn](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0740-delete-and-earn) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0502-ipo](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/manasveeshegaonkar-png/leetcode/tree/master/0658-find-k-closest-elements) |
